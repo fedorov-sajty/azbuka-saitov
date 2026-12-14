@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Сайты для малого бизнеса за 1 день - Сергей Федоров</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#1B2431; --copper:#B4662A; --copper-d:#8F4F1E;
+    --paper:#F7F7F5; --card:#FFFFFF; --line:#D9D9D4;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Manrope',sans-serif;background:var(--paper);color:var(--ink);
+       font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+  h1,h2,h3{font-family:'Playfair Display',serif;line-height:1.2}
+  a{color:inherit}
+
+  header{border-bottom:1px solid var(--line);background:var(--paper);
+         position:sticky;top:0;z-index:10}
+  .head-in{display:flex;align-items:center;justify-content:space-between;height:72px}
+  nav a{margin-left:28px;text-decoration:none;font-weight:600;font-size:15px}
+  nav a:hover{color:var(--copper)}
+
+  .hero{padding:88px 0 72px}
+  .hero .tag{font-weight:800;font-size:14px;letter-spacing:.12em;color:var(--copper);
+             text-transform:uppercase;margin-bottom:18px}
+  .hero h1{font-size:52px;max-width:18ch;margin-bottom:20px}
+  .hero p{max-width:56ch;font-size:19px;margin-bottom:34px}
+  .btn{display:inline-block;background:var(--copper);color:#fff;text-decoration:none;
+       font-weight:800;font-size:16px;padding:16px 34px;border-radius:8px;border:0;
+       cursor:pointer;transition:background .2s}
+  .btn:hover{background:var(--copper-d)}
+  .hero .note{margin-top:16px;font-size:14px;color:#5a6270}
+
+  section{padding:64px 0;border-top:1px solid var(--line)}
+  h2{font-size:34px;margin-bottom:12px}
+  .lead{max-width:60ch;color:#39414f;margin-bottom:36px}
+
+  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:26px}
+  .card h3{font-size:20px;margin-bottom:10px}
+  .card p{font-size:15px;color:#39414f}
+  .price{font-family:'Playfair Display',serif;font-size:28px;color:var(--copper);
+         margin:14px 0 6px}
+  .card ul{margin:10px 0 0 18px;font-size:15px;color:#39414f}
+
+  .steps{counter-reset:step;display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+  .step{background:var(--card);border:1px solid var(--line);border-radius:12px;
+        padding:24px 24px 24px 76px;position:relative}
+  .step::before{counter-increment:step;content:counter(step);
+        position:absolute;left:22px;top:22px;width:36px;height:36px;border-radius:50%;
+        background:var(--ink);color:#fff;font-weight:800;display:flex;
+        align-items:center;justify-content:center}
+  .step h3{font-size:18px;margin-bottom:6px}
+  .step p{font-size:15px;color:#39414f}
+
+  .about{display:grid;grid-template-columns:1.2fr .8fr;gap:32px;align-items:start}
+  .about .facts{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:26px}
+  .facts div{padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+  .facts div:last-child{border-bottom:0}
+  .facts b{color:var(--copper)}
+
+  footer{background:#E8E8E6;color:#39414F;padding:56px 0;border-top:1px solid var(--line)}
+  footer h2{color:var(--ink);font-size:28px;margin-bottom:10px}
+  footer p{max-width:52ch;color:#4A5260;margin-bottom:24px}
+  .foot-bottom{margin-top:36px;padding-top:20px;border-top:1px solid #C9C9C4;
+               font-size:13px;color:#6A7280;display:flex;justify-content:space-between}
+
+  @media (max-width:860px){
+    .grid3,.steps,.about{grid-template-columns:1fr}
+    .hero h1{font-size:36px}
+    nav{display:none}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap head-in">
+    <img src="brand/logo.svg" alt="ФЕДОРОВ.САЙТЫ" width="220" height="48">
+    <nav>
+      <a href="#komu">Кому</a>
+      <a href="#ceny">Цены</a>
+      <a href="#kak">Как работаю</a>
+      <a href="#obo-mne">Обо мне</a>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <section class="hero" style="border-top:0">
+    <div class="tag">Вайб-сайты · Санкт-Петербург · работаю по России</div>
+    <h1>Сайт для вашего бизнеса за 1 рабочий день</h1>
+    <p>Делаю одностраничные сайты для мастеров, магазинов и небольших компаний
+       с помощью нейросетей. Быстро, по понятным ценам, без технического
+       разговора - вы говорите о деле, я показываю готовый результат.</p>
+    <a class="btn" href="#kontakty">Обсудить задачу</a>
+    <div class="note">Первый показ макета - бесплатно. Не понравилось - просто скажите «нет».</div>
+  </section>
+
+  <section id="komu">
+    <h2>Кому подходит</h2>
+    <p class="lead">Тем, у кого есть карточка на Яндекс.Картах и соцсети,
+       но нет нормального сайта: заказать «у студии» - долго и дорого.</p>
+    <div class="grid3">
+      <div class="card">
+        <h3>Мастера и услуги</h3>
+        <p>Электрики, сантехники, ремонтники, репетиторы. Клиент смотрит
+           сайт 20 секунд и звонит тому, кто выглядит солиднее.</p>
+      </div>
+      <div class="card">
+        <h3>Локальная торговля</h3>
+        <p>Магазины, пекарни, мастерские. Каталог, адрес, часы работы,
+           кнопка «Позвонить» - всё на одной странице.</p>
+      </div>
+      <div class="card">
+        <h3>Поставщики и малые производства</h3>
+        <p>B2B-компании, которым нужна визитка с прайсом и формой заявки.
+           15 лет я сам работал в такой компании - знаю кухню изнутри.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="ceny">
+    <h2>Цены без сюрпризов</h2>
+    <p class="lead">Цена называется до начала работы и не меняется в процессе.</p>
+    <div class="grid3">
+      <div class="card">
+        <h3>Визитка</h3>
+        <div class="price">15 000 ₽</div>
+        <ul>
+          <li>1 страница, ваш фирменный стиль</li>
+          <li>Текст помогаю написать</li>
+          <li>Срок: 1 день</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Сайт с заявками</h3>
+        <div class="price">35 000 ₽</div>
+        <ul>
+          <li>До 5 блоков под вашу услугу</li>
+          <li>Форма заявки на почту</li>
+          <li>Срок: 2-3 дня</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Поддержка</h3>
+        <div class="price">5 000 ₽/мес</div>
+        <ul>
+          <li>Правки и обновления</li>
+          <li>Слежу, чтобы сайт работал</li>
+          <li>Отвечаю в день обращения</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="kak">
+    <h2>Как я работаю</h2>
+    <p class="lead">Понятный порядок: вы всегда знаете, на каком шаге мы находимся.</p>
+    <div class="steps">
+      <div class="step">
+        <h3>Разговор 20 минут</h3>
+        <p>Вы рассказываете о деле обычными словами. Я задаю вопросы
+           и записываю, что должно быть на сайте.</p>
+      </div>
+      <div class="step">
+        <h3>Макет за день</h3>
+        <p>Собираю первую версию и присылаю ссылку. Смотрите с телефона
+           или компьютера, говорите, что поправить.</p>
+      </div>
+      <div class="step">
+        <h3>Правки словами</h3>
+        <p>Пишете обычным текстом: «поменяй фото», «кнопку сделай заметнее».
+           Я вношу правки в тот же день.</p>
+      </div>
+      <div class="step">
+        <h3>Публикация</h3>
+        <p>Вывожу сайт в интернет на ваш домен или подбираю новый.
+           Показываю, как им пользоваться.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="obo-mne">
+    <h2>Обо мне</h2>
+    <div class="about">
+      <div>
+        <p class="lead" style="margin-bottom:18px">Меня зовут Сергей Федоров.
+           15 лет был генеральным директором
+           компании промышленных комплектующих: подшипники, редукторы, запчасти.
+           Знаю, как малый бизнес считает деньги и почему «дорогой сайт»
+           почти никогда не окупается.</p>
+        <p class="lead">Сейчас делаю сайты с помощью нейросетей: они берут
+           на себя техническую работу, поэтому я держу цены в разы ниже
+           студийных, а сроки - в разы короче.</p>
+      </div>
+      <div class="facts">
+        <div><b>15 лет</b> - генеральный директор ООО «НПК "НОРДТЕХНО-СПб"»</div>
+        <div><b>Советник</b> Ассоциации промышленных предприятий СПб по кооперации</div>
+        <div><b>Директор</b> по маркетингу и ВЭД</div>
+        <div><b>1 день</b> - срок первого макета</div>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<footer id="kontakty">
+  <div class="wrap">
+    <h2>Обсудим ваш сайт?</h2>
+    <p>Напишите пару слов о своём деле - отвечу в тот же день,
+       назову цену и срок. Первый показ макета бесплатный.</p>
+    <a class="btn" href="mailto:sergey@fedorov-sajty.ru">Написать Сергею</a>
+    <div class="foot-bottom">
+      <span>ФЕДОРОВ.САЙТЫ · Санкт-Петербург</span>
+      <span>Сделано с помощью нейросетей · 2026</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -30,10 +30,15 @@
              text-transform:uppercase;margin-bottom:18px}
   .hero h1{font-size:52px;max-width:18ch;margin-bottom:20px}
   .hero p{max-width:56ch;font-size:19px;margin-bottom:34px}
-  .btn{display:inline-block;background:var(--copper);color:#fff;text-decoration:none;
+  .btn{display:inline-block;background:#2ea043;color:#fff;text-decoration:none;
        font-weight:800;font-size:16px;padding:16px 34px;border-radius:8px;border:0;
-       cursor:pointer;transition:background .2s}
-  .btn:hover{background:var(--copper-d)}
+       cursor:pointer;transition:background .2s;animation:pulse 2s infinite}
+  .btn:hover{background:#1a7f37}
+  @keyframes pulse{
+    0%{box-shadow:0 0 0 0 rgba(46,160,67,.55)}
+    70%{box-shadow:0 0 0 16px rgba(46,160,67,0)}
+    100%{box-shadow:0 0 0 0 rgba(46,160,67,0)}
+  }
   .hero .note{margin-top:16px;font-size:14px;color:#5a6270}
 
   section{padding:64px 0;border-top:1px solid var(--line)}
